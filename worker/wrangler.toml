@@ -4,7 +4,7 @@ compatibility_date = "2026-11-01"
 
 [[kv_namespaces]]
 binding = "CHALLENGES"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "ec0ace1f66ae4772b2aa582063afcac3"
 
 [vars]
 SITE_KEYS = '{"whipcha_demo_public_key":["https://whiplashstudio.github.io"]}'

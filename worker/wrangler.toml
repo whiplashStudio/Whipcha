@@ -1,0 +1,11 @@
+name = "whipcha-verify"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "CHALLENGES"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+SITE_KEYS = '{"whipcha_demo_public_key":["https://whiplashstudio.github.io"]}'
+# Set secrets with: wrangler secret put WHIPCHA_SECRET and wrangler secret put SITE_SECRETS
